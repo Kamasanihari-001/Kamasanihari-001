@@ -1,7 +1,11 @@
 <h1 align="center">Hi 👋, I'm HARI K</h1>
 <h3 align="center">A passionate Cloud and DevOps Engineer from India</h3>
 
+- 🌍 I'm based in **India**
+
 - 📫 How to reach me **kamasanihari001@gmail.com**
+
+- 🧠 I'm currently learning [DevOps](DevOps)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
