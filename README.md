@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm HARI K</h1>
 <h3 align="center">A passionate Cloud and DevOps Engineer from India</h3>
-
+🌍 I'm based in India
+✉️ You can contact me at kamasanihari001@gmail.com
+🧠 I'm currently learning DevOps
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/https://www.linkedin.com/in/hari-kamasani-08501a355/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/hari-kamasani-08501a355/" height="30" width="40" /></a>
